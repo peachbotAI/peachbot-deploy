@@ -1,10 +1,11 @@
 # PeachBot Deploy
 
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
-![Version](https://img.shields.io/badge/version-0.1.0-green.svg)
-![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
+![Version](https://img.shields.io/badge/version-0.3.0-green.svg)
+![Version](https://img.shields.io/badge/version-0.3.0-green.svg)
 ![Architecture](https://img.shields.io/badge/design-deterministic-orange.svg)
 ![Execution](https://img.shields.io/badge/runtime-edge--native-purple.svg)
+![Simulation](https://img.shields.io/badge/simulation-deterministic-blue.svg)
 
 
 > **The Control Plane for Edge Intelligence.** \> PeachBot Deploy is the high-performance orchestration layer designed to execute deterministic distributed intelligence across localized hardware.
@@ -92,6 +93,35 @@ graph TD
 
 -----
 
+## Deterministic Signal Engine (v0.3)
+
+PeachBot Deploy now includes a fully **config-driven signal generation engine**, replacing all non-deterministic runtime behavior.
+
+### Key Properties
+
+- Deterministic (tick-based, reproducible)
+- Configurable signal modes
+- Node-aware signal variation
+- Research-grade simulation fidelity
+
+### Supported Modes
+
+- **stable** → constant signals  
+- **noisy** → bounded oscillations  
+- **spike** → controlled anomaly injection  
+- **drift** → gradual deviation over time  
+
+### Configuration Example
+
+```yaml
+SIGNAL:
+  mode: spike
+  base: 1.0
+  amplitude: 0.5
+  frequency: 0.2
+  noise: 0.1
+  ```
+
 ## Installation & Initialization
 
 ### 1\. Synchronize Environment
@@ -131,6 +161,7 @@ When the system initializes, the orchestrator performs a three-stage sequence:
 ## Design Philosophy
 
   * **Data Sovereignty**: Strictly protocol-driven; no raw data leakage between layers.
+  * **Config-Driven**: No hardcoded behavior. All system dynamics originate from structured configuration.
   * **Hardware-First**: Logic adapts to the physical constraints of the edge device, not vice versa.
   * **Deterministic Only**: Every decision path is traceable and verifiable.
   * **Visibility**: If it isn't monitored, it isn't running.

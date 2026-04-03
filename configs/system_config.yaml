@@ -1,0 +1,62 @@
+# -----------------------------
+# PeachBot Deploy System Config
+# -----------------------------
+
+ENV: development
+
+# -----------------------------
+# SIGNAL ENGINE
+# -----------------------------
+SIGNAL:
+  mode: spike        # stable | noisy | spike | drift
+  base: 1.0
+  amplitude: 0.5
+  frequency: 0.2
+  noise: 0.1
+
+# -----------------------------
+# NODE CONFIGURATION
+# -----------------------------
+NODES:
+  ALPHA:
+    threshold: 1.8
+  BRAVO:
+    threshold: 2.2
+  CHARLIE:
+    threshold: 2.6
+  SWAPIN:
+    threshold: 1.1
+
+# -----------------------------
+# ANOMALY SETTINGS
+# -----------------------------
+ANOMALY:
+  enabled: true
+  timeline_size: 10
+
+# -----------------------------
+# SEVERITY SETTINGS
+# -----------------------------
+SEVERITY:
+  LOW: 0.2
+  MEDIUM: 0.5
+  HIGH: 1.0
+
+# -----------------------------
+# DASHBOARD SETTINGS
+# -----------------------------
+DASHBOARD:
+  refresh_rate: 0.4
+  history_size: 20
+
+# -----------------------------
+# REPLAY SETTINGS
+# -----------------------------
+REPLAY:
+  speed: 0.5
+
+# -----------------------------
+# HARDWARE PROFILES (FUTURE)
+# -----------------------------
+HARDWARE:
+  mode: AUTO   # LOW | MID | HIGH | AUTO
