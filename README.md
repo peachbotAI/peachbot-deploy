@@ -177,3 +177,16 @@ PeachBot Deploy is a tool for deterministic research and innovation.
 
 **Swapin Vidya** *Lead Architect — PeachBot Research & Innovation*
 
+-----
+
+## Version
+
+**v0.3.0 — Deterministic Simulation Complete**
+
+- Config-driven nodes
+- Structured anomaly system
+- Severity-based intelligence
+- Deterministic signal engine
+
+-----
+
