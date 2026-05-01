@@ -122,29 +122,63 @@ SIGNAL:
   noise: 0.1
   ```
 
+
 ## Installation & Initialization
 
-### 1\. Synchronize Environment
+### 1. Setup Environment
+
+#### Windows
 
 ```bash
-# Initialize Python Virtual Environment
+scripts\start.bat
+```
+
+#### Linux / macOS
+
+```bash
+chmod +x scripts/setup.sh
+chmod +x scripts/start.sh
+
+./scripts/setup.sh
+./scripts/start.sh
+```
+
+---
+
+### 2. What These Scripts Do
+
+**setup.sh**
+
+* Creates Python virtual environment
+* Installs dependencies
+* Installs PeachBot in editable mode
+
+**start.sh / start.bat**
+
+* Activates virtual environment
+* Launches PeachBot system
+
+---
+
+### 3. Optional: Manual Setup (Advanced Users)
+
+```bash
+# Create virtual environment
 python -m venv venv
 
-# Activate Environment
+# Activate
 # Windows:
 venv\Scripts\activate
-# Linux/MacOS:
+# Linux/macOS:
 source venv/bin/activate
 
-# Install Ecosystem Dependencies
-pip install rich
+# Install dependencies
+pip install -r requirements.txt
+
+# Run
+python -m launcher.system
 ```
 
-### 2\. Execute Orchestration
-
-```bash
-python launcher/system.py
-```
 
 -----
 
